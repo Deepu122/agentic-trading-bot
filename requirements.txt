@@ -1,0 +1,13 @@
+langgraph
+tavily-python
+polygon
+langchain
+langgraph
+langchain-google-genai
+python-dotenv
+streamlit
+fastapi[all]
+uvicorn
+langchain-pinecone
+pypdf
+-e .
